@@ -26,4 +26,6 @@ jobs:
       - name: Run tests
         run: |
           pip install pytest
-          pytest; code=$?; if [ $code -ne 0 ] && [ $code -ne 5 ]; then exit $code; fi
+          code=0
+          pytest || code=$?
+          if [ "$code" -ne 0 ] && [ "$code" -ne 5 ]; then exit "$code"; fi
