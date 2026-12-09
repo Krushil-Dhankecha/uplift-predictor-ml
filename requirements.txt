@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+joblib
+scikit-uplift
+
+# rf_treated.pkl and rf_control.pkl in this repo were pickled with 1.7.1, and
+# the repo has no training data to rebuild them from. A newer scikit-learn
+# loads them with an "invalid results" warning, so the version is pinned.
+scikit-learn==1.7.1
